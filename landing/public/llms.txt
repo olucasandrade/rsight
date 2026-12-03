@@ -1,0 +1,8 @@
+# rsight
+
+> rsight is an open-source terminal UI written in Rust for searching files, folders, code content, and AI conversations in your home directory.
+
+- [Website and installation](https://rsight.sh/)
+- [Source code](https://github.com/olucasandrade/rsight)
+
+Install with `cargo install rsight`.
